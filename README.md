@@ -79,6 +79,14 @@ I don't always start with a clear answer. More often, I start with a question, a
 
 Eventually, it usually starts making sense.
 
+### 🎓 Certifications
+
+**[Neo4j Certified Professional](https://graphacademy.neo4j.com/c/22076924-2358-4dd5-a056-f76a284c6a7d/)**
+
+Issued by Neo4j GraphAcademy · December 2026
+
+Related bootcamp: [Neo4j Certification on DIO](https://www.dio.me/bootcamp/neo4j-certification).
+
 ### 🛰️ Find me elsewhere
 
 <p>
